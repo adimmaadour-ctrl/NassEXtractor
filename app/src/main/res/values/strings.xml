@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مستخرج النصوص</string>
+    <string name="tagline">يستخرج النص من ملفات PDF والصور، دون إنترنت</string>
+
+    <string name="section_file">الملف</string>
+    <string name="pick_file">اختيار ملف PDF أو صورة</string>
+    <string name="no_file">لم تختر ملفاً بعد.</string>
+    <string name="share_tip">يمكنك أيضاً مشاركة أي ملف PDF أو صورة من تطبيق آخر (واتساب، الملفات، Drive…) واختيار «مستخرج النصوص».</string>
+    <string name="file_pdf">%1$s\nعدد الصفحات: %2$d</string>
+    <string name="file_image">%1$s\n(صورة)</string>
+    <string name="unnamed_file">ملف بلا اسم</string>
+    <string name="default_file_name">نص مستخرج</string>
+
+    <string name="section_options">الإعدادات</string>
+    <string name="label_lang">لغة النص</string>
+    <string name="label_quality">طريقة القراءة</string>
+    <string name="quality_fast">سريعة</string>
+    <string name="quality_best">دقيقة</string>
+    <string name="quality_note">الدقيقة أفضل للنص العربي، لكنها أبطأ مرتين إلى ثلاث مرات.</string>
+    <string name="quality_best_missing">القراءة الدقيقة غير متوفرة في هذه النسخة؛ تُستعمل السريعة.</string>
+    <string name="label_pages">الصفحات</string>
+    <string name="from">من</string>
+    <string name="to">إلى</string>
+    <string name="page_markers">كتابة رقم الصفحة قبل نص كل صفحة</string>
+
+    <string name="start">استخراج النص</string>
+    <string name="stop">إيقاف</string>
+    <string name="opening_file">جارٍ فتح الملف…</string>
+    <string name="ready_to_start">الملف جاهز. اضغط «استخراج النص».</string>
+    <string name="preparing">جارٍ تجهيز محرك القراءة…</string>
+    <string name="reading_page">جارٍ قراءة الصفحة %1$d (%2$d من %3$d)</string>
+    <string name="reading_image">جارٍ قراءة الصورة…</string>
+    <string name="eta_minutes">\nالوقت المتبقي نحو %1$d دقيقة</string>
+    <string name="eta_under_minute">\nالوقت المتبقي أقل من دقيقة</string>
+    <string name="stopping">جارٍ الإيقاف بعد الصفحة الحالية…</string>
+    <string name="stopped">توقف الاستخراج بعد %1$d من %2$d صفحة. يمكنك نسخ ما استُخرج أو حفظه.</string>
+    <string name="finished_pages">اكتمل الاستخراج: %1$d صفحة في %2$s.</string>
+    <string name="finished_image">اكتمل الاستخراج في %1$s.</string>
+    <string name="duration_seconds">%1$d ثانية</string>
+    <string name="duration_minutes">%1$d دقيقة و%2$d ثانية</string>
+    <string name="no_text_found">لم يُعثر على نص. تأكد من وضوح الصورة ومن اختيار اللغة الصحيحة.</string>
+    <string name="keeps_running">يستمر الاستخراج في الخلفية. افتح التطبيق لمتابعته.</string>
+
+    <string name="section_result">النص المستخرج</string>
+    <string name="copy">نسخ</string>
+    <string name="share">مشاركة Word</string>
+    <string name="save_docx">حفظ Word</string>
+    <string name="save_txt">حفظ نص</string>
+    <string name="preview_note">المعاينة تعرض بداية النص فقط، والملف المحفوظ أو المنسوخ يحتوي النص كاملاً.</string>
+    <string name="page_marker">— صفحة %1$d —</string>
+
+    <string name="copied">تم نسخ النص</string>
+    <string name="too_long_to_copy">النص أطول من أن يُنسخ. احفظه ملف Word أو شاركه.</string>
+    <string name="nothing_to_copy">لا يوجد نص لنسخه</string>
+    <string name="share_title">مشاركة الملف</string>
+    <string name="saved">تم حفظ الملف</string>
+
+    <string name="busy">انتظر حتى تنتهي العملية الحالية</string>
+    <string name="pick_first">اختر ملفاً أولاً</string>
+    <string name="no_picker">لا يوجد تطبيق لاختيار الملفات</string>
+    <string name="no_share_app">لا يوجد تطبيق للمشاركة</string>
+    <string name="err_open">تعذّر فتح الملف. إن كان ملف PDF محمياً بكلمة سر فأزل الحماية أولاً.</string>
+    <string name="err_ocr">حدث خطأ أثناء القراءة.</string>
+    <string name="err_memory">الصفحة أكبر من أن تتسع لها ذاكرة الهاتف.</string>
+    <string name="err_save">تعذّر حفظ الملف</string>
+</resources>
