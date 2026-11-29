@@ -20,7 +20,9 @@ android {
             // Covers practically every Android phone in use, and keeps the app small.
             abiFilters 'arm64-v8a', 'armeabi-v7a'
         }
-        buildTypes {
+            }
+
+    buildTypes {
         release {
             minifyEnabled false
         }
@@ -28,8 +30,6 @@ android {
             signingConfig signingConfigs.debug
         }
     }
-
-
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
